@@ -990,11 +990,14 @@ body{
 .perspective-col p{font-size:10px;line-height:1.7;color:#a8adb5;margin:0}
 @media(max-width:640px){.perspective-box{grid-template-columns:1fr}.flow-badge-grid{grid-template-columns:1fr}}
 
-/* SSP revamp portfolio thumbnail */
-.ssp-real-visual{padding:58px 20px 28px;min-height:385px;overflow:hidden}
-.ssp-real-image{width:94%;height:300px;max-width:94%;max-height:300px;object-fit:cover;object-position:center;border-radius:14px;border:1px solid rgba(255,255,255,.18);box-shadow:0 22px 55px rgba(0,0,0,.48)}
-.ssp-image-caption{bottom:10px;color:#cbd5e1}
-@media(max-width:640px){.ssp-real-visual{min-height:320px;padding:55px 14px 25px}.ssp-real-image{width:100%;max-width:100%;height:220px;max-height:220px;object-fit:cover}}
+/* SSP portfolio thumbnail and safe prototype link */
+.ssp-real-visual{padding:58px 22px 42px}
+.ssp-real-image.ssp-project-thumbnail{
+  display:block;width:100%;height:auto;max-width:100%;max-height:none;
+  object-fit:contain;border:0;border-radius:12px;box-shadow:0 18px 45px rgba(0,0,0,.42)
+}
+.prototype-disclaimer{margin:9px 0 0;color:#9aa3b4;font-size:10px;line-height:1.45}
+@media(max-width:640px){.ssp-real-image.ssp-project-thumbnail{width:100%;max-width:100%}}
 
 </style>
 </head>
@@ -1046,8 +1049,8 @@ body{
 <div aria-label="Product focus areas" class="about-focus-tags">
 <span>Product discovery</span><span>Product analytics</span><span>AI &amp; automation</span><span>Customer journeys</span>
 </div>
-<div class="experience-card"><div class="experience-mark">PM</div><div class="experience-copy"><div class="experience-top"><b>Product Owner · Digital Lending & Lending Platforms</b><span>2025 — PRESENT</span></div><span class="experience-company">Axis Bank · Mumbai, India</span><p>Digital lending across LOS and LMS, product roadmap, business requirements, backlog ownership, sprint delivery, partner journeys, compliance coordination and customer experience.</p></div></div>
-<div class="experience-card"><div class="experience-mark muted-mark">BA</div><div class="experience-copy"><div class="experience-top"><b>Business Analyst · Payments & Technology</b><span>2023 — 2025</span></div><span class="experience-company">Axis Bank</span><p>Global Payment System (GPS), enterprise payment workflows, BRD/FRD documentation, functional requirements, integration analysis, regulatory enhancements, UAT and stakeholder coordination.</p></div></div>
+<div class="experience-card"><div class="experience-mark">PM</div><div class="experience-copy"><div class="experience-top"><b>Product Owner · Digital Lending & Lending Platforms</b><span>2025 — PRESENT</span></div><span class="experience-company">Axis Bank · Mumbai, India</span><p>Product ownership across digital personal-loan post-disbursement servicing, Self-Service Portal and LMS enhancements; requirements, backlog refinement, sprint delivery and customer experience.</p></div></div>
+<div class="experience-card"><div class="experience-mark muted-mark">BA</div><div class="experience-copy"><div class="experience-top"><b>Business Analyst · Payments & Technology</b><span>2023 — 2025</span></div><span class="experience-company">Axis Bank</span><p>Digital banking and payment initiatives including GPS, enterprise payment workflows, BRD/FRD documentation, functional requirements, integration analysis, regulatory enhancements, UAT and stakeholder coordination.</p></div></div>
 <div class="career-card reveal">
 <div class="career-badge"><span class="mini-dot mint"></span> NEXT CHAPTER · CAREER DIRECTION</div>
 <h3>Why I am looking for my next product challenge</h3>
@@ -1070,12 +1073,12 @@ body{
 <div class="project-grid case-study-grid">
 <article class="project-card project-featured reveal" data-category="lending">
 <div class="project-visual ssp-real-visual"><div class="visual-top"><span class="visual-pill">AXIS BANK · CUSTOMER PORTAL</span><span class="visual-number">01</span></div>
-<img alt="Digital Personal Loan Self-Service Portal revamp design thumbnail" class="ssp-real-image" src="assets/ssp-revamp-thumbnail.png"/>
-<div class="ssp-image-caption">SSP REVAMP DESIGN · CONCEPT PREVIEW</div>
+<img alt="Digital Loan Self-Service Portal product case study thumbnail showing the redesigned mobile-first customer dashboard" class="ssp-real-image ssp-project-thumbnail" src="./ssp-revamp-thumbnail.png" loading="lazy" />
+<div class="ssp-image-caption">SSP REVAMP · INTERACTIVE UI PROTOTYPE</div>
 </div>
 <div class="project-info"><div class="project-meta"><span>AXIS BANK · DIGITAL LENDING</span><span class="status-text">PRODUCT OWNERSHIP</span></div>
 <h3>Digital Personal Loan – Self-Service Portal (SSP) &amp; LMS Servicing</h3>
-<p>Product ownership for post-disbursement digital personal-loan servicing through the Self-Service Portal (SSP) and Loan Management System (LMS). Scope includes customer servicing journeys, repayment workflows, document access, mandate changes, part-payment and foreclosure, with cross-functional coordination across business, operations, engineering and QA.</p>
+<p>Product ownership and delivery support for post-disbursement digital personal-loan servicing through the Self-Service Portal (SSP) and Loan Management System (LMS). Work includes customer servicing journeys and enhancements across repayment, document access and loan-service requests, in collaboration with business, operations, technology and QA teams.</p>
 <div class="case-metrics-badge-row">
 <span class="metric-pill"><b>+30%</b> digital self-service adoption</span>
 <span class="metric-pill"><b>48h → 24h</b> request TAT</span>
@@ -1087,21 +1090,21 @@ body{
 </div>
 <div class="tag-row"><span>LMS &amp; Self-Service</span><span>LOS Journey Simplification</span><span>Agile Delivery</span><span>Product Analytics</span></div>
 <button class="text-link project-details" data-project="ssp" type="button">Explore case study <span>↗</span></button>
-<a class="external-portal-link" href="https://lendingplatform.axis.bank.in/selfserviceportal/?intent=DASHBOARD" rel="noopener noreferrer" target="_blank">Open Axis Bank Self-Service Portal <span>↗</span></a>
+<a class="external-portal-link" href="./axis_self_service_portal_final_prototype.html" target="_blank" rel="noopener noreferrer">View SSP Revamp Prototype <span>↗</span></a><p class="prototype-disclaimer">Independent portfolio prototype with illustrative customer and loan data. Not an official Axis Bank service.</p>
 </div>
 </article>
 <article class="project-card reveal" data-category="payments">
-<div class="project-visual payments-visual"><div class="visual-top"><span class="visual-pill">AXIS BANK · PAYMENT RAILS</span><span class="visual-number">02</span></div>
+<div class="project-visual payments-visual"><div class="visual-top"><span class="visual-pill">BANKING PAYMENTS · BUSINESS ANALYSIS</span><span class="visual-number">02</span></div>
 <div class="case-graphic payment-graphic"><div class="graphic-node channel-node">INTERNET / MOBILE<br/>BANKING</div><div class="graphic-line"></div><div class="graphic-node hub-node">GPS<br/><small>PAYMENT MIDDLEWARE</small></div><div class="graphic-line"></div><div class="rail-stack"><button type="button" data-rail="upi">UPI</button><button type="button" data-rail="neft">NEFT</button><button type="button" data-rail="rtgs">RTGS</button><button type="button" data-rail="imps">IMPS</button><button type="button" data-rail="ift">IFT</button></div><div class="graphic-foot">CHANNEL · VALIDATION · ROUTING · CORE BANKING</div></div>
 </div>
 <div class="project-info"><div class="project-meta"><span>AXIS BANK · PAYMENTS</span><span class="status-text">BUSINESS ANALYSIS</span></div><h3>Global Payment System (GPS)</h3>
 <p>Business analysis for payment middleware connecting internet/mobile banking channels with Finacle core banking and payment rails including NEFT, RTGS, IMPS and internal fund transfers. Work also covered UPI-related payment workflows where applicable.</p>
 
 <div class="before-after-box">
-<div class="ba-col before"><b>BEFORE</b><p>Channel timeouts causing ambiguous transaction states; manual reversal backlog.</p></div>
-<div class="ba-col after"><b>AFTER</b><p>Idempotency enforcement, automated 15-min timeout reversals, sub-second latency.</p></div>
+<div class="ba-col before"><b>BEFORE</b><p>Payment workflows involve multiple systems, response states and operational dependencies.</p></div>
+<div class="ba-col after"><b>AFTER</b><p>Requirements analysis, testing coordination and workflow improvements; GPS processing efficiency improved by 20%.</p></div>
 </div>
-<div class="tag-row"><span>UPI / NEFT / RTGS / IMPS</span><span>Middleware Architecture</span><span>Idempotency</span><span>Regulatory SLAs</span></div>
+<div class="tag-row"><span>NEFT / RTGS / IMPS</span><span>Finacle</span><span>SFMS</span><span>Business Analysis</span></div>
 <button class="text-link project-details" data-project="gps" type="button">Explore case study <span>↗</span></button>
 </div>
 </article>
@@ -1151,7 +1154,7 @@ body{
   <div class="lifecycle-phase lifecycle-phase-focus"><span>05 · MANAGE</span><b>LMS & SSP</b><p>Repayments · Servicing · Part-payment · Foreclosure · Customer experience</p></div>
  </div>
  <div class="lifecycle-notes">
-   <article><span class="mono">LOS · ORIGINATION &amp; PARTNER ACQUISITION</span><h3>Journey Simplification &amp; Drop-off Analysis</h3><p>Exposure to partner-led origination journeys and their hand-offs into the bank's LOS, including application capture, verification, underwriting and agreement stages. <b>Key Finding:</b> Analysis proved drop-offs were driven by KYC validation, bank dedupe, and bureau/BRE credit policy rules rather than technical failures (&lt;0.5% tech drop-off).</p></article>
+   <article><span class="mono">LOS · ORIGINATION &amp; PARTNER ACQUISITION</span><h3>Journey Simplification &amp; Drop-off Analysis</h3><p>Exposure to partner-led origination journeys and their hand-offs into the bank's LOS, including application capture, verification, underwriting and agreement stages. This section represents domain understanding and cross-functional exposure, not sole ownership of the full origination platform. <b>Key Finding:</b> Analysis proved drop-offs were driven by KYC validation, bank dedupe, and bureau/BRE credit policy rules rather than technical failures (&lt;0.5% tech drop-off).</p></article>
    <article><span class="mono">LMS &amp; SSP · CORE PRODUCT OWNERSHIP</span><h3>Post-Disbursement Servicing &amp; Automation</h3><p>Direct product ownership for the Self-Service Portal (SSP): loan dashboard, automated SOA/RPS/welcome kit downloads, EMI date change, mandate management, part-payment with tenure/EMI reduction, and foreclosure quotation.</p></article>
   </div>
  </section>
@@ -1162,39 +1165,39 @@ body{
       <div class="eyebrow">04 / PRODUCT DECISION ARTIFACTS</div>
       <h2>Trade-offs, frameworks &amp; product calls.</h2>
     </div>
-    <p>Product ownership is defined by making the right calls under tight constraints. Here are three concrete decision frameworks from my lending, payments, and origination work.</p>
+    <p>Product work involves balancing customer needs, business value, delivery effort and operational considerations. These examples describe the frameworks I use to structure product and analysis decisions.</p>
   </div>
   <div class="decision-grid reveal">
     <div class="decision-card">
       <div>
-        <span class="decision-tag">PRIORITIZATION FRAMEWORK · RICE MATRIX</span>
-        <h3>SSP Servicing Scope: Instant Docs vs. Digital Foreclosure</h3>
+        <span class="decision-tag">PRIORITISATION FRAMEWORK · VALUE & EFFORT</span>
+        <h3>SSP Servicing Scope: Evaluating Customer & Operational Value</h3>
         <p class="decision-body">Engineering capacity allowed only 2 major epics in Q1. Backlog had: (A) Instant Document Downloads (SOA/RPS), (B) EMI Cycle Date Change, (C) Full Digital Foreclosure, (D) Part-Payment Calculator.</p>
         <div class="decision-box">
           <b>TRADE-OFF &amp; RATIONALE</b>
-          <p>Instant Documents had 10x higher customer volume (50k/mo) and simple read APIs (RICE Score 850), while Foreclosure had high complexity with penalty recalculations (RICE Score 320). <b>Decision:</b> Shipped Instant Documents in Sprint 1, eliminating 60% of manual branch tickets within 45 days before sequencing foreclosure in Phase 2.</p>
+          <p>I assess servicing enhancements by considering customer need, operational impact, implementation effort, dependencies and delivery capacity. Priorities and release sequencing are aligned with stakeholders and the delivery team.</p>
         </div>
       </div>
     </div>
     <div class="decision-card">
       <div>
-        <span class="decision-tag">TRANSACTION ARCHITECTURE · STATE MACHINE</span>
-        <h3>GPS Middleware: Timeout Handling &amp; Idempotency Rules</h3>
-        <p class="decision-body">Network latency between GPS and NPCI switches during peak IMPS hours left customer accounts debited with uncertain switch responses.</p>
+        <span class="decision-tag">PAYMENTS · BUSINESS ANALYSIS</span>
+        <h3>GPS Payments: Requirements & Exception Analysis</h3>
+        <p class="decision-body">Payment processing can involve multiple systems and dependencies. As a Business Analyst, I supported workflow analysis, requirements clarification and testing coordination for payment enhancements.</p>
         <div class="decision-box">
           <b>TRADE-OFF &amp; RATIONALE</b>
-          <p>Immediate reversal risks double-credit if the switch completes later; waiting for EOD reconciliation causes customer panic. <b>Decision:</b> Enforced strict UUID idempotency at API gateway + built a 3-tier state machine (INITIATED → IN_FLIGHT max 120s → auto-enquiry). If unconfirmed after 3 retries, marked PENDING_REVERSAL with instant SMS and automated 15-minute batch reversal.</p>
+          <p>Payment exceptions require clear expected outcomes and coordination across systems. My contribution focused on understanding the business process, clarifying requirements and supporting test coverage with business and technology teams.</p>
         </div>
       </div>
     </div>
     <div class="decision-card">
       <div>
-        <span class="decision-tag">FUNNEL ANALYTICS · ROOT CAUSE TRIAGE</span>
-        <h3>LOS Funnel: Tech Latency vs. Risk/Policy Drop-Offs</h3>
-        <p class="decision-body">Partner channels showed 42% abandonment between Sanction Offer and Agreement Execution. Stakeholders initially assumed API latency and server timeouts were causing customer exit.</p>
+        <span class="decision-tag">FUNNEL ANALYSIS · INVESTIGATION APPROACH</span>
+        <h3>LOS Funnel: Understanding Application Drop-Offs</h3>
+        <p class="decision-body">Partner-led loan origination can involve multiple customer, policy and system steps. Understanding where applicants exit requires validated funnel data and collaboration with the teams responsible for each stage.</p>
         <div class="decision-box">
           <b>TRADE-OFF &amp; RATIONALE</b>
-          <p>Engineering proposed a 3-month API rewrite. <b>Decision:</b> Instrumented step-level event logging separating HTTP 5xx errors from rejection codes. Disproved the tech hypothesis (&lt;0.5% technical failure) and showed 82% of drop-offs were driven by CKYC address mismatch and KFS fee hesitation. Solved via inline OTP verification and fee transparency, saving 3 months of dev effort.</p>
+          <p>A useful investigation separates technical errors from policy, verification and customer-experience reasons. I use this as an analysis framework and would validate any findings with approved product data before recommending changes.</p>
         </div>
       </div>
     </div>
@@ -1345,7 +1348,7 @@ ORDER BY total_initiated DESC;</code></pre>
     <span>ENGINEERING MINDSET · PEDIGREE INDEPENDENT</span>
   </div>
   <div class="edu-body">
-    <p><b>Bachelor of Engineering (B.E.)</b> · Pimpri Chinchwad College of Engineering (PCCOE), Pune University (2021)<br/>
+    <p><b>Bachelor of Engineering (B.E.), Mechanical Engineering</b> · Pimpri Chinchwad College of Engineering (PCCOE), Pune University (2021)<br/>
     <b>Quality Assurance &amp; Software Testing Certification</b> · Manipal Global</p>
   </div>
   <div class="edu-highlight">
@@ -1362,17 +1365,17 @@ ORDER BY total_initiated DESC;</code></pre>
 </div>
 <div class="resume-actions">
 <button class="button button-primary resume-button" id="view-resume" type="button">View resume <span>↗</span></button>
-<a class="button button-quiet resume-download-button" download="Akshay_Jathar_Resume.pdf" href="Akshay_Jathar_Resume.pdf">Download PDF <span>↓</span></a>
+<a class="button button-quiet resume-download-button" download="Akshay_Jathar_Product_Owner_Resume_Updated.pdf" href="Akshay_Jathar_Product_Owner_Resume_Updated.pdf">Download PDF <span>↓</span></a>
 </div>
 </div>
 </section>
-<section class="section-shell contact-section" id="contact"><div class="contact-card reveal"><div aria-hidden="true" class="contact-orb"></div><div class="eyebrow">13 / NEXT UP</div><h2>Have a problem<br/>worth solving?</h2><p>I'm open to conversations about product, AI, automation, and opportunities to build useful things.</p><div class="contact-actions"><a class="button button-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akshayjatharsocial%40gmail.com&amp;su=Portfolio%20Inquiry" id="email-link" rel="noopener noreferrer" target="_blank">Get in touch <span>↗</span></a><a class="button button-quiet" href="https://www.linkedin.com/in/akshay-jathar" id="linkedin-link" rel="noreferrer" target="_blank">Connect on LinkedIn <span>↗</span></a></div><div class="contact-bottom"><span class="mono">INDIA · OPEN TO PRODUCT CONVERSATIONS</span><span class="contact-spark">✳</span></div></div></section>
+<section class="section-shell contact-section" id="contact"><div class="contact-card reveal"><div aria-hidden="true" class="contact-orb"></div><div class="eyebrow">13 / NEXT UP</div><h2>Have a problem<br/>worth solving?</h2><p>I'm open to conversations about product, AI, automation, and opportunities to build useful things.</p><div class="contact-actions"><a class="button button-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=akshayjathar027%40gmail.com&amp;su=Portfolio%20Inquiry" id="email-link" rel="noopener noreferrer" target="_blank">Get in touch <span>↗</span></a><a class="button button-quiet" href="https://www.linkedin.com/in/akshay-jathar" id="linkedin-link" rel="noreferrer" target="_blank">Connect on LinkedIn <span>↗</span></a></div><div class="contact-bottom"><span class="mono">INDIA · OPEN TO PRODUCT CONVERSATIONS</span><span class="contact-spark">✳</span></div></div></section>
 </main>
 <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">AJ</span><span>AKSHAY JATHAR<span class="brand-sub">PRODUCT · FINTECH · TECHNOLOGY</span></span></a><span class="footer-center">Business analysis. Product ownership. Fintech delivery.</span><span class="mono footer-year">© <span id="year">2026</span> AJ</span></footer>
 <dialog aria-labelledby="resume-dialog-title" class="resume-dialog" id="resume-dialog">
 <div class="resume-dialog-head"><div><div class="eyebrow">PDF DOCUMENT</div><h2 id="resume-dialog-title">Akshay Jathar — Resume</h2></div><button aria-label="Close resume viewer" class="resume-dialog-close" type="button">×</button></div>
 <div class="resume-viewer"><iframe id="resume-frame" src="Akshay_Resume.pdf#toolbar=0&amp;navpanes=0&amp;view=FitH" title="Akshay Jathar resume PDF"></iframe></div>
-<div class="resume-dialog-foot"><span>Scroll within the document to read the full resume.</span><a download="Akshay_Jathar_Resume.pdf" href="Akshay_Jathar_Resume.pdf">Download PDF ↓</a></div>
+<div class="resume-dialog-foot"><span>Scroll within the document to read the full resume.</span><a download="Akshay_Jathar_Product_Owner_Resume_Updated.pdf" href="Akshay_Jathar_Product_Owner_Resume_Updated.pdf">Download PDF ↓</a></div>
 </dialog>
 <dialog class="project-dialog" id="project-dialog">
   <button aria-label="Close project brief" class="dialog-close">×</button>
@@ -1463,14 +1466,14 @@ const projectBriefs = {
   ssp: {
     kicker: 'DIGITAL LENDING · AXIS BANK · PRODUCT OWNERSHIP',
     title: 'Digital Personal Loans – Self-Service Portal & LMS Servicing',
-    description: 'Product ownership for post-disbursement digital personal-loan servicing through the Self-Service Portal (SSP) and Loan Management System (LMS), covering customer servicing journeys, repayment workflows, document access, mandate changes, part-payment and foreclosure.',
+    description: 'Product ownership and delivery support for post-disbursement digital personal-loan servicing through the Self-Service Portal (SSP) and Loan Management System (LMS), with a focus on customer servicing journeys and workflow enhancements.',
     beforeLabel: 'SITUATION & CHALLENGE (BEFORE)',
     afterLabel: 'OUTCOME & PRODUCT IMPACT',
-    before: 'Customers depended on assisted channels for routine loan-servicing requests, including Statement of Accounts (SOA), Repayment Schedules (RPS), welcome kits, foreclosure quotes and EMI cycle date changes. Request fulfilment took around 48 hours and recurring complaints added to servicing effort.',
-    after: 'Digital self-service adoption improved by 30%; average request turnaround time reduced from around 48 hours to 24 hours; and monthly complaint volume reduced from approximately 1,000 to 150.',
+    before: 'Customers relied on assisted channels for several routine loan-servicing requests, creating avoidable effort and longer fulfilment times.',
+    after: 'Digital self-service adoption increased by 30%; average request turnaround time reduced from 48 hours to 24 hours; and monthly complaints reduced from approximately 1,000 to 150.',
     problem: 'Post-disbursement servicing required simpler customer journeys and lower dependency on assisted channels. The product challenge was to make routine loan information and servicing requests easier to complete digitally while coordinating dependencies across LMS, payment mandates, operations and technology teams.',
-    ba_perspective: 'Mapped AS-IS vs. TO-BE servicing journeys; authored granular BRD and Functional Specifications; formulated field-level integration mapping across Finacle Core Banking, LMS, and API Gateway; designed comprehensive edge-case test matrices covering moratoriums, broken mandates, and partial repayments for multi-stakeholder UAT sign-off.',
-    pm_perspective: 'Owned end-to-end product roadmap and sprint backlog; utilized RICE prioritization to sequence instant document downloads ahead of complex foreclosure workflows; aligned InfoSec, Legal, Credit Risk, and RBI Digital Lending compliance; established real-time KPI tracking for digital adoption and operational TAT.',
+    ba_perspective: 'Worked with business and technology stakeholders to understand servicing needs, document requirements, clarify workflows and support UAT and release activities.',
+    pm_perspective: 'Contributed to product roadmap execution, backlog refinement, user stories, sprint planning and delivery coordination. Worked with relevant stakeholders on requirements, testing and post-release improvements.',
     scope: [
       'Self-Service Portal (SSP) Ownership: Led product requirements, user stories, and agile delivery for the unified customer servicing portal.',
       'Document Access: Delivered self-service access to key loan documents, including Statement of Account (SOA), Repayment Schedule (RPS), welcome kit and loan agreement.',
@@ -1490,32 +1493,32 @@ const projectBriefs = {
     beforeLabel: 'SITUATION & CHALLENGE (BEFORE)',
     afterLabel: 'PROCESS & SYSTEM INTERVENTION (AFTER)',
     before: 'Heterogeneous payment rails (instant vs batch, on-us vs off-us) with varying response codes created channel timeouts, ambiguous in-flight states, customer reconciliation disputes, and potential double-debit risks.',
-    after: 'Engineered strict UUID idempotency validation, a 3-tier automated timeout reversal state machine, and real-time mapping across ISO 8583 / SFMS messaging protocols, establishing automated exception queues and sub-second middleware processing.',
+    after: 'Contributed to GPS payment-processing analysis and optimisation through requirements clarification, workflow understanding, testing coordination and cross-functional collaboration. The work contributed to a 20% improvement in transaction-processing efficiency.',
     problem: 'Payment rails operate under heterogeneous protocols (instant vs batch, on-us vs off-us) and strict regulatory SLAs. Middleware must validate payloads, enforce idempotency, maintain transactional integrity, and orchestrate automated reversals across high-concurrency peak loads.',
-    ba_perspective: 'Analyzed ISO 8583, SFMS, and ISO 20022 message specifications; mapped transaction lifecycles and response code error matrices across NPCI, RBI, and Finacle Core Banking; formulated end-to-end UAT test scenarios for edge-case network dropouts, reversal queues, and high-load batch reconciliations.',
-    pm_perspective: 'Collaborated with payments product leadership and IT engineering to prioritize rail stability enhancements; managed regulatory audit compliance with RBI Turnaround Time (TAT) mandates; aligned cross-functional operations desks on automated exception resolution.',
+    ba_perspective: 'Supported business analysis for payment-system enhancements, including requirements documentation, process understanding, testing coordination and issue follow-up with relevant teams.',
+    pm_perspective: 'Collaborated with business and technology stakeholders on payment-system requirements, delivery coordination, UAT and issue resolution.',
     scope: [
-      'Payment Rails Coverage: Analysed and specified transaction lifecycles for UPI (P2P/P2M intent & QR), NEFT (half-hourly batches), RTGS (high-value gross settlement), IMPS (24x7 instant), and IFT (on-us ledger movements).',
-      'Idempotency & Double-Debit Prevention: Designed unique transaction reference (UUID) validation at middleware ingress, ensuring zero duplicate debits during retries or network drops.',
-      'Timeout & Reversal State Machine: Engineered automated enquiry and reverse-posting queues for unconfirmed IMPS/UPI transactions, ensuring compliance with RBI turnaround SLAs.',
-      'Core Banking & Switch Integration: Mapped channel request/response schemas to Finacle core banking APIs, SFMS messaging formats, and NPCI switch specifications.',
+      'Payment Systems: Worked on business analysis and requirements for payment initiatives involving NEFT, RTGS, IMPS and internal fund transfer systems.',
+      'Requirements & Process Analysis: Helped clarify payment workflows, business rules and functional requirements with business and technology stakeholders.',
+      'Testing & Delivery Support: Supported UAT coordination, defect follow-up and validation of payment-system enhancements.',
+      'Banking Integrations: Supported payment-related integration requirements involving Finacle and SFMS./response schemas to Finacle core banking APIs, SFMS messaging formats, and NPCI switch specifications.',
       'Bulk Payments & Migration: Supported ABBPS bulk payment enhancements and Citi-to-Axis transaction migration journeys.',
       'Testing & Sign-off: Authored comprehensive edge-case test matrices, coordinated multi-system UAT, managed defect triage, and secured operational and compliance sign-offs.'
     ],
-    metrics: 'Engineered sub-second middleware latency · 100% automated handling for timeout reversals · Strict UUID idempotency · Zero duplicate postings · 100% regulatory compliance with RBI SLAs.',
+    metrics: 'Contributed to a 20% improvement in GPS transaction-processing efficiency.',
     status: 'AXIS BANK · PAYMENTS · BUSINESS ANALYST'
   },
   mca: {
-    kicker: 'MERCHANT FINANCE · AXIS BANK · PLANNED & IN DEVELOPMENT',
+    kicker: 'INDEPENDENT PRODUCT CONCEPT · MERCHANT FINANCE · EXPLORATION',
     title: 'Merchant Cash Advance – Equated Daily Instalments (EDI)',
-    description: 'Partner-led merchant credit proposition featuring daily equated deductions aligned with merchant POS and QR settlement cash inflows. Under active product definition and risk modeling.',
+    description: 'Independent product concept exploring a merchant credit proposition with repayment schedules aligned to merchant cash flows. This is a learning and product exploration exercise, not a launched bank product.',
     beforeLabel: 'MARKET PROBLEM & AS-IS CHALLENGE',
     afterLabel: 'PRODUCT ARCHITECTURE & TARGET MODEL (IN DEV)',
     before: 'Small merchants operate on daily cash flows rather than monthly salaries. Traditional monthly lump-sum EMIs create recurring end-of-month liquidity crunches, leading to payment bounces, steep penal charges, and elevated early 30+ DPD default rates.',
     after: 'Designing an Equated Daily Instalment (EDI) model with split-settlement webhooks to deduct micro-instalments directly from daily POS/QR merchant settlements, combined with holiday roll-forward rules and proactive retention logic.',
     problem: 'Architecting an Equated Daily Instalment (EDI) mechanism integrated with aggregator settlement APIs that accounts for daily revenue fluctuations, bank holidays, non-trading days, and automated recovery without punitive borrower friction.',
     ba_perspective: 'Drafting business process flows for webhook-based split settlement; defining business rules for bank holidays and zero-sales days; modeling amortization logic for daily interest accrual vs principal reduction; specifying exception handling for partial collections.',
-    pm_perspective: 'Leading discovery with merchant aggregator partners; evaluating merchant repayment propensity and risk sensitivity; defining MVP scope and release phasing; aligning LMS engineering, Credit Underwriting, and Legal on daily collection agreements.',
+    pm_perspective: 'Exploring user needs, repayment options, MVP scope, operational dependencies and risk considerations as part of an independent product concept.',
     scope: [
       'EDI Model Architecture: Formulating daily deduction schedules, maximum settlement debit thresholds (e.g. max 20% of daily sales), and bank holiday roll-forward rules.',
       'Aggregator Settlement Webhooks: Designing webhook payloads and security protocols to trigger deductions directly at merchant settlement cut-off.',
@@ -1637,16 +1640,16 @@ const paymentRailDetails = {
     badges: [
       { label: 'TIMEOUT & AUTO-REVERSAL', text: 'If switch times out within 120s, transaction is tagged PENDING_REVERSAL. Auto-enquiry polls NPCI; unconfirmed debits are auto-reversed within 15 minutes.' },
       { label: 'DISPUTE & CHARGEBACK', text: 'Integrated with NPCI UDIR (Unified Dispute & Issue Resolution) framework for automated T+1 credit reversal without manual branch tickets.' },
-      { label: 'BA / TECH LENS', text: 'Enforced UUID idempotency on incoming payloads; mapped NPCI error code taxonomy (U30, U69, U91); targeted >99.4% STP rate.' },
-      { label: 'REGULATORY COMPLIANCE', text: 'Full compliance with RBI Harmonisation of Turnaround Time (TAT) and customer compensation guidelines for failed transactions.' }
+      { label: 'BA / TECH LENS', text: 'Supported requirements clarification and testing coordination for payment-system enhancements.' },
+      { label: 'REGULATORY COMPLIANCE', text: 'Considered operational requirements and applicable process controls with relevant stakeholders.' }
     ],
     scope: [
       'P2P & P2M Payment Lifecycles: Documented intent, QR scan, collect request, and recurring auto-pay mandate workflows.',
-      'Idempotency Guardrails: Enforced database constraint and Redis cache checks on RRN to prevent duplicate debits during network retries.',
-      'Timeout State Machine: Formulated automated 3-tier polling and reversal queues to eliminate customer fund lockups.',
-      'UAT & Defect Triage: Executed high-concurrency simulation scenarios testing dropouts between NPCI switch and Finacle core.'
+      'Requirements Analysis: Helped clarify business requirements, process flows and expected outcomes with relevant stakeholders.',
+      'UAT & Defect Follow-up: Supported validation of functional changes and coordination of issue resolution.',
+      'Testing Support: Coordinated with stakeholders on UAT scenarios, defects and validation activities.'
     ],
-    metrics: 'Sub-2s roundtrip latency · Zero duplicate postings · Automated 15-minute reversal queue · 99.4%+ Straight-Through Processing.'
+    metrics: 'Business analysis contribution to payment workflow and processing improvements.'
   },
   neft: {
     title: 'NEFT — National Electronic Funds Transfer (End-to-End Flow)',
@@ -1700,7 +1703,7 @@ const paymentRailDetails = {
       'Treasury Liquidity Coordination: Specified automated intraday liquidity monitoring thresholds to prevent settlement queue freezes.',
       'Edge-Case Testing: Conducted stress testing for EOD cut-off extensions and interbank liquidity rejections.'
     ],
-    metrics: 'Sub-second central switch transmission · 100% SLA compliance (<30m credit) · Zero pending EOD high-value reconciliation breaks.'
+    metrics: 'Experience supporting payment-related business analysis and functional validation.'
   },
   imps: {
     title: 'IMPS — Immediate Payment Service (End-to-End Flow)',
@@ -1724,10 +1727,10 @@ const paymentRailDetails = {
     scope: [
       'Transaction State Machine Architecture: Specified multi-state transition workflows handling unconfirmed switch responses safely.',
       'Idempotent API Design: Engineered unique transaction reference deduplication preventing double-debits during mobile network drops.',
-      'Automated Reversal Queues: Replaced manual branch investigation queues with fully automated 15-minute reversal batch triggers.',
+      'Process Analysis: Contributed to analysis of payment workflows and operational improvement opportunities.',
       'UAT Defect Triage: Authored edge-case test matrices simulating switch dropouts, core timeouts, and beneficiary account freezes.'
     ],
-    metrics: 'Sub-2s roundtrip processing latency · 100% automated handling for timeout reversals · Zero duplicate postings · 99.4%+ STP rate.'
+    metrics: 'Business analysis contribution to payment workflow improvements; GPS processing efficiency improved by 20%.'
   },
   ift: {
     title: 'IFT — Internal Fund Transfer (End-to-End Flow)',
@@ -1821,7 +1824,7 @@ const sqlExamples = {
   today_disbursements: {
     file: 'today_disbursements_status.sql',
     title: "Today's Disbursements: Success, Failure, In-Progress & Drop-Off",
-    desc: "Real-time operational dashboard query monitoring today's loan disbursements across payment rails, aggregating success, failure, in-progress, and drop-offs with amount and count.",
+    desc: "Illustrative dashboard query for loan disbursements using a sample schema across payment rails, aggregating success, failure, in-progress, and drop-offs with amount and count.",
     kpi: "Total Volume Disbursed (₹ Cr) · Success Rate % · Failed Payouts · In-Progress Stuck SLAs",
     sql: `SELECT
   DATE(disbursement_initiated_at) AS disbursement_date,
@@ -1863,8 +1866,8 @@ ORDER BY total_leads DESC;`
   los_dropoff_reasons: {
     file: 'los_dropoff_root_cause_triage.sql',
     title: "LOS Drop-Off Root Cause: Tech vs. Credit Policy & KYC",
-    desc: "Segment drop-offs into Technical Gateway Errors (<0.5%) vs Credit Policy, CKYC address mismatch, and dedupe checks to prevent unnecessary engineering re-architecture.",
-    kpi: "Tech Error Rate (<0.5%) · Bureau Reject % · KYC Mismatch % · Dedupe Drop %",
+    desc: "Illustrative query structure to segment drop-offs by technical, credit-policy, verification and dedupe categories using a sample schema.",
+    kpi: "Technical error rate · Bureau rejection rate · KYC mismatch rate · Dedupe drop-off",
     sql: `SELECT
   funnel_stage,
   COUNT(DISTINCT application_id) AS total_dropoffs,
